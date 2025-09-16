@@ -68,10 +68,11 @@ public class Main {
             }
             BigInteger constant = lagrangeInterpolation(xs, ys, k);
 
-            System.out.println("\nRecovered constant term (P(0)) = " + constant);
+            System.out.println(constant);
 
         } catch (Exception e) {
             e.printStackTrace();
         }
     }
 }
+
